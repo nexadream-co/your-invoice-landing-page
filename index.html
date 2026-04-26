@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <!-- ============== BASIC META ============== -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1abc9c" />
+    <meta name="color-scheme" content="light" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- ============== SEO ============== -->
+    <title>Your Invoice — Aplikasi Pembuat Invoice Profesional Gratis &amp; Offline</title>
+    <meta name="description" content="Your Invoice adalah aplikasi pembuat invoice profesional gratis untuk Android. Buat invoice rapi dalam kurang dari satu menit dengan template gratis, dukungan offline, multi-klien, multi-bisnis, dan multi mata uang (IDR &amp; USD)." />
+    <meta name="keywords" content="aplikasi invoice, invoice maker, invoice generator, pembuat invoice, aplikasi invoice gratis, invoice offline, template invoice, invoice profesional, aplikasi tagihan, invoice indonesia, invoice rupiah, invoice usd, your invoice, nexadream, faktur, faktur penjualan, aplikasi UMKM, invoice freelancer" />
+    <meta name="author" content="nexadream.id" />
+    <meta name="publisher" content="nexadream.id" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="rating" content="general" />
+    <meta name="distribution" content="global" />
+    <meta name="language" content="Indonesian" />
+    <meta name="geo.region" content="ID-JI" />
+    <meta name="geo.placename" content="Jember, Indonesia" />
+    <meta name="geo.position" content="-8.1844;113.6681" />
+    <meta name="ICBM" content="-8.1844, 113.6681" />
+
+    <link rel="canonical" href="https://yourinvoice.nexadream.id/" />
+    <link rel="alternate" hreflang="id" href="https://yourinvoice.nexadream.id/" />
+    <link rel="alternate" hreflang="x-default" href="https://yourinvoice.nexadream.id/" />
+
+    <!-- ============== OPEN GRAPH ============== -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Your Invoice" />
+    <meta property="og:title" content="Your Invoice — Aplikasi Pembuat Invoice Profesional Gratis &amp; Offline" />
+    <meta property="og:description" content="Buat invoice profesional dalam kurang dari satu menit. Gratis, offline, multi-klien, multi-bisnis, dan multi mata uang (IDR &amp; USD). Tersedia di Google Play Store." />
+    <meta property="og:url" content="https://yourinvoice.nexadream.id/" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:image" content="https://yourinvoice.nexadream.id/assets/screenshoots/home.jpg" />
+    <meta property="og:image:secure_url" content="https://yourinvoice.nexadream.id/assets/screenshoots/home.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Tampilan beranda aplikasi Your Invoice" />
+
+    <!-- ============== TWITTER CARD ============== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@nexadream" />
+    <meta name="twitter:creator" content="@nexadream" />
+    <meta name="twitter:title" content="Your Invoice — Aplikasi Pembuat Invoice Profesional Gratis &amp; Offline" />
+    <meta name="twitter:description" content="Buat invoice profesional dalam kurang dari satu menit. Gratis, offline, multi-klien, multi-bisnis, dan multi mata uang (IDR &amp; USD)." />
+    <meta name="twitter:image" content="https://yourinvoice.nexadream.id/assets/screenshoots/home.jpg" />
+    <meta name="twitter:image:alt" content="Tampilan beranda aplikasi Your Invoice" />
+
+    <!-- ============== APPLE / PWA ============== -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Your Invoice" />
+    <meta name="application-name" content="Your Invoice" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- ============== ICONS ============== -->
+    <link rel="icon" type="image/png" href="assets/brand/logo.png" />
+    <link rel="apple-touch-icon" href="assets/brand/logo.png" />
+
+    <!-- ============== FONTS ============== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- ============== TAILWIND CDN ============== -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50:  '#e8faf5',
+                            100: '#c5f2e5',
+                            200: '#8de7cf',
+                            300: '#4dd8b5',
+                            400: '#2acba5',
+                            500: '#1abc9c',
+                            600: '#16a085',
+                            700: '#0f766e',
+                            800: '#115e59',
+                        },
+                        ink: {
+                            900: '#0b1f1c',
+                            800: '#13302a',
+                            700: '#1f4a41',
+                        },
+                        surface: {
+                            50:  '#fbfdfc',
+                            100: '#f3f7f5',
+                            200: '#e6efeb',
+                        },
+                    },
+                    boxShadow: {
+                        soft: '0 12px 40px -16px rgba(15, 118, 110, 0.18)',
+                        ring: '0 0 0 6px rgba(26, 188, 156, 0.12)',
+                    },
+                },
+            },
+        };
+    </script>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ============== JSON-LD: SoftwareApplication ============== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Your Invoice",
+        "alternateName": "Your Invoice — Pembuat Invoice",
+        "operatingSystem": "Android",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Invoice Generator",
+        "description": "Aplikasi pembuat invoice profesional gratis dengan dukungan offline, multi-klien, multi-bisnis, dan multi mata uang (IDR & USD).",
+        "url": "https://yourinvoice.nexadream.id/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.caraguna.your_invoice&hl=id",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.caraguna.your_invoice&hl=id",
+        "image": "https://yourinvoice.nexadream.id/assets/brand/logo.png",
+        "inLanguage": "id-ID",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "IDR"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "120",
+            "bestRating": "5",
+            "worstRating": "1"
+        },
+        "author": {
+            "@type": "Organization",
+            "name": "nexadream.id",
+            "url": "https://nexadream.id"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "nexadream.id",
+            "url": "https://nexadream.id"
+        }
+    }
+    </script>
+
+    <!-- ============== JSON-LD: Organization ============== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "nexadream.id",
+        "url": "https://nexadream.id",
+        "logo": "https://yourinvoice.nexadream.id/assets/brand/logo.png",
+        "description": "Perusahaan software dan IT consultant yang mengembangkan produk digital berkualitas, salah satunya aplikasi Your Invoice.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jember",
+            "addressRegion": "Jawa Timur",
+            "addressCountry": "ID"
+        },
+        "contactPoint": [{
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "halo@nexadream.id",
+            "telephone": "+62-851-5966-4106",
+            "availableLanguage": ["Indonesian", "English"]
+        }],
+        "sameAs": [
+            "https://nexadream.id"
+        ]
+    }
+    </script>
+
+    <!-- ============== JSON-LD: FAQPage ============== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Apakah aplikasi Your Invoice benar-benar gratis?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ya. Anda dapat mengunduh dan menggunakan seluruh fitur utama Your Invoice tanpa biaya langganan apa pun. Tidak ada biaya tersembunyi dan tidak ada watermark pada invoice yang dihasilkan."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Apakah data invoice saya aman?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Sangat aman. Semua data — termasuk daftar klien, profil bisnis, dan riwayat invoice — disimpan di local storage perangkat Anda dan tidak dikirim ke server mana pun."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Apakah aplikasi bisa digunakan tanpa internet?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Bisa. Your Invoice dirancang untuk berjalan sepenuhnya secara offline. Anda dapat membuat invoice di mana saja, kapan saja, bahkan saat tidak ada sinyal."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Apakah saya bisa mengelola lebih dari satu bisnis?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Tentu. Anda dapat menyimpan beberapa profil bisnis dan beralih di antara keduanya dengan cepat saat membuat invoice baru."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Mata uang apa saja yang didukung Your Invoice?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Saat ini Your Invoice mendukung Rupiah (IDR) dan US Dollar (USD), dengan nilai konversi yang dapat Anda atur secara manual sesuai kurs yang berlaku."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Bagaimana cara menambahkan metode pembayaran ke invoice?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Buka menu pengaturan, pilih Metode Pembayaran, lalu tambahkan rekening bank, e-wallet, atau metode lain yang ingin ditampilkan otomatis di setiap invoice yang Anda buat."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Apakah Your Invoice cocok untuk freelancer dan UMKM?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Sangat cocok. Your Invoice dirancang khusus untuk freelancer, pelaku UMKM, dan bisnis kecil yang membutuhkan tools penagihan cepat tanpa kerumitan software akuntansi yang besar."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Apakah saya bisa mengekspor invoice ke PDF?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Bisa. Setiap invoice yang Anda buat dapat langsung diekspor menjadi file PDF profesional yang siap dibagikan via WhatsApp, email, atau aplikasi pesan lainnya."
+                }
+            }
+        ]
+    }
+    </script>
+</head>
+<body class="bg-surface-50 text-slate-700 font-sans antialiased overflow-x-hidden">
+
+    <!-- Decorative background -->
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+        <div class="absolute inset-0 bg-grid"></div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Skip to content (a11y + SEO) -->
+    <a href="#hero" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-brand-500 focus:text-white">Lewati ke konten utama</a>
+
+    <!-- ============== NAVBAR ============== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <nav class="mt-4 flex items-center justify-between rounded-2xl border border-surface-200 bg-white/85 backdrop-blur-xl px-4 sm:px-6 py-3 shadow-soft" aria-label="Navigasi utama">
+                <a href="#hero" class="flex items-center gap-2.5" aria-label="Your Invoice — beranda">
+                    <span class="relative inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white border border-surface-200 overflow-hidden">
+                        <img src="assets/brand/logo.png" alt="Logo Your Invoice" width="32" height="32" class="h-7 w-7 object-contain" />
+                    </span>
+                    <span class="font-display font-bold text-slate-900 text-lg tracking-tight">Your Invoice</span>
+                </a>
+
+                <ul class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+                    <li><a href="#fitur" class="hover:text-brand-600 transition">Fitur</a></li>
+                    <li><a href="#cara-kerja" class="hover:text-brand-600 transition">Cara Kerja</a></li>
+                    <li><a href="#galeri" class="hover:text-brand-600 transition">Galeri</a></li>
+                    <li><a href="#manfaat" class="hover:text-brand-600 transition">Manfaat</a></li>
+                    <li><a href="#tentang" class="hover:text-brand-600 transition">Tentang</a></li>
+                    <li><a href="#faq" class="hover:text-brand-600 transition">FAQ</a></li>
+                </ul>
+
+                <div class="flex items-center gap-2">
+                    <a href="https://play.google.com/store/apps/details?id=com.caraguna.your_invoice&hl=id" target="_blank" rel="noopener"
+                        class="hidden sm:inline-flex btn-primary text-sm py-2 px-4">
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814 13.79 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zM14.93 13.14l2.71 2.71-11.022 6.28zm0-2.28L6.618 1.87 17.64 8.15zM20.36 8.96l2.61 1.49a1 1 0 0 1 0 1.74l-2.7 1.54-3.13-3.135z"/></svg>
+                        Unduh
+                    </a>
+                    <button id="menu-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-surface-200 hover:bg-surface-100 transition">
+                        <svg class="h-5 w-5 text-slate-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="md:hidden hidden mt-2 rounded-2xl border border-surface-200 bg-white shadow-soft p-4">
+                <ul class="flex flex-col gap-1 text-sm font-medium text-slate-700">
+                    <li><a href="#fitur" class="block px-3 py-2 rounded-lg hover:bg-surface-100">Fitur</a></li>
+                    <li><a href="#cara-kerja" class="block px-3 py-2 rounded-lg hover:bg-surface-100">Cara Kerja</a></li>
+                    <li><a href="#galeri" class="block px-3 py-2 rounded-lg hover:bg-surface-100">Galeri</a></li>
+                    <li><a href="#manfaat" class="block px-3 py-2 rounded-lg hover:bg-surface-100">Manfaat</a></li>
+                    <li><a href="#tentang" class="block px-3 py-2 rounded-lg hover:bg-surface-100">Tentang</a></li>
+                    <li><a href="#faq" class="block px-3 py-2 rounded-lg hover:bg-surface-100">FAQ</a></li>
+                    <li class="mt-2">
+                        <a href="https://play.google.com/store/apps/details?id=com.caraguna.your_invoice&hl=id" target="_blank" rel="noopener"
+                            class="btn-primary w-full justify-center">Unduh di Play Store</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============== HERO ============== -->
+        <section id="hero" class="relative pt-32 pb-20 sm:pt-40 sm:pb-28" aria-labelledby="hero-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                    <div class="reveal">
+                        <span class="inline-flex items-center gap-2 rounded-full border border-brand-100 bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700">
+                            <span class="relative flex h-2 w-2">
+                                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-500 opacity-75"></span>
+                                <span class="relative inline-flex h-2 w-2 rounded-full bg-brand-500"></span>
+                            </span>
+                            Tersedia di Google Play Store
+                        </span>
+
+                        <h1 id="hero-title" class="mt-5 font-display font-extrabold text-slate-900 text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+                            Buat Invoice Profesional dalam <span class="text-gradient">Hitungan Detik</span>.
+                        </h1>
+
+                        <p class="mt-6 text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed">
+                            Your Invoice adalah aplikasi pembuat invoice (invoice maker) gratis untuk Android yang membantu freelancer,
+                            pelaku UMKM, dan bisnis kecil menghasilkan invoice rapi dan siap kirim &mdash; tanpa rumus rumit, tanpa langganan,
+                            dan tanpa koneksi internet. Cukup isi data, pilih template, lalu invoice langsung jadi dalam bentuk PDF profesional.
+                        </p>
+
+                        <div class="mt-8 flex flex-wrap items-center gap-3">
+                            <a href="https://play.google.com/store/apps/details?id=com.caraguna.your_invoice&hl=id" target="_blank" rel="noopener" class="btn-primary">
+                                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814 13.79 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zM14.93 13.14l2.71 2.71-11.022 6.28zm0-2.28L6.618 1.87 17.64 8.15zM20.36 8.96l2.61 1.49a1 1 0 0 1 0 1.74l-2.7 1.54-3.13-3.135z"/></svg>
+                                Unduh Gratis di Play Store
+                            </a>
+                            <a href="#fitur" class="btn-ghost">Lihat Fitur Lengkap</a>
+                        </div>
+
+                        <!-- Trust badges -->
+                        <div class="mt-10 grid grid-cols-3 gap-3 max-w-md">
+                            <div class="trust-pill">
+                                <span class="trust-pill__num">&lt; 1</span>
+                                <span class="trust-pill__lbl">Menit per Invoice</span>
+                            </div>
+                            <div class="trust-pill">
+                                <span class="trust-pill__num">100%</span>
+                                <span class="trust-pill__lbl">Offline &amp; Privat</span>
+                            </div>
+                            <div class="trust-pill">
+                                <span class="trust-pill__num">Gratis</span>
+                                <span class="trust-pill__lbl">Tanpa Langganan</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hero phone mockup -->
+                    <div class="reveal flex justify-center lg:justify-end">
+                        <div class="relative">
+                            <div class="absolute -inset-10 bg-gradient-to-br from-brand-200/60 via-brand-100/50 to-brand-50 blur-3xl rounded-full" aria-hidden="true"></div>
+                            <div class="phone-frame floaty">
+                                <img src="assets/screenshoots/home.jpg" alt="Tampilan beranda aplikasi Your Invoice di Android" width="320" height="660" class="phone-screen" />
+                            </div>
+                            <!-- Floating chips -->
+                            <div class="absolute -left-6 top-10 hidden sm:flex chip" aria-hidden="true">
+                                <svg class="h-4 w-4 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+                                Invoice terkirim
+                            </div>
+                            <div class="absolute -right-4 bottom-16 hidden sm:flex chip" aria-hidden="true">
+                                <svg class="h-4 w-4 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg>
+                                Hemat waktu 10x
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== INTRODUCTION ============== -->
+        <section class="relative py-12 sm:py-16">
+            <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center reveal">
+                <p class="eyebrow justify-center">Solusi Invoice Modern</p>
+                <h2 class="section-title">Mengapa membuat invoice harus repot?</h2>
+                <p class="section-sub mx-auto">
+                    Banyak pelaku usaha masih membuat invoice secara manual menggunakan spreadsheet atau aplikasi office desktop.
+                    Cara ini memakan waktu, rentan salah hitung, dan sulit dilakukan saat berada di luar kantor. Your Invoice hadir
+                    sebagai solusi modern: aplikasi mobile pembuat invoice yang ringan, cepat, bekerja tanpa internet, dan
+                    menyimpan seluruh data Anda secara aman di perangkat sendiri. Cocok untuk siapa pun yang ingin terlihat
+                    profesional di mata klien tanpa membuang waktu berharga di belakang layar komputer.
+                </p>
+            </div>
+        </section>
+
+        <!-- ============== FEATURES ============== -->
+        <section id="fitur" class="relative py-20 sm:py-28" aria-labelledby="fitur-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Fitur Unggulan</p>
+                    <h2 id="fitur-title" class="section-title">Semua yang Anda butuhkan untuk membuat invoice — di satu aplikasi.</h2>
+                    <p class="section-sub">
+                        Your Invoice dirancang khusus untuk freelancer, UMKM, dan pelaku usaha yang menghargai kecepatan dan kontrol penuh atas data mereka.
+                        Setiap fitur dipikirkan agar Anda bisa fokus mengembangkan bisnis, bukan tersangkut urusan administrasi.
+                    </p>
+                </div>
+
+                <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+                        <h3>Cepat &amp; Mudah</h3>
+                        <p>Buat invoice lengkap dalam waktu kurang dari satu menit lewat alur input yang sederhana, terurut, dan intuitif. Tidak ada kurva belajar yang rumit.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+                        <h3>Template Gratis</h3>
+                        <p>Beragam template invoice profesional yang siap pakai &mdash; semuanya gratis, tanpa watermark, dan dapat disesuaikan dengan identitas bisnis Anda.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14 0"/><path d="M2 8.82a16 16 0 0 1 20 0"/><path d="M8.5 16.43a6 6 0 0 1 7 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg></div>
+                        <h3>100% Offline</h3>
+                        <p>Buat dan kelola invoice di mana saja tanpa koneksi internet &mdash; cocok untuk lokasi dengan sinyal terbatas, perjalanan, maupun tempat usaha di pelosok.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.3 8 10 4.6-.7 8-5 8-10V6z"/></svg></div>
+                        <h3>Privasi Terjaga</h3>
+                        <p>Semua data riwayat invoice tersimpan aman di local storage perangkat Anda &mdash; tidak diunggah ke server mana pun, tidak dianalisa, tidak dijual.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                        <h3>Multi Klien &amp; Bisnis</h3>
+                        <p>Simpan banyak data klien dan kelola lebih dari satu profil bisnis dalam satu aplikasi. Beralih konteks dengan cepat tanpa harus input ulang.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg></div>
+                        <h3>Multi Mata Uang</h3>
+                        <p>Dukungan dua mata uang yaitu Rupiah (IDR) dan US Dollar (USD), dengan nilai konversi yang dapat Anda atur secara manual sesuai kurs harian.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20"/><path d="M6 14h4"/></svg></div>
+                        <h3>Metode Pembayaran</h3>
+                        <p>Tambahkan beberapa metode pembayaran &mdash; rekening bank, e-wallet, atau lainnya &mdash; dan sertakan otomatis di invoice agar klien lebih mudah membayar.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h12"/></svg></div>
+                        <h3>Pajak &amp; Diskon</h3>
+                        <p>Tambahkan pajak dan diskon dengan satu sentuhan. Total tagihan dihitung otomatis dan akurat, sehingga Anda tidak perlu repot menghitung manual.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg></div>
+                        <h3>Ekspor &amp; Bagikan</h3>
+                        <p>Hasilkan PDF rapi yang siap dikirim via email, WhatsApp, atau aplikasi pesan lainnya dalam sekali tap. Cetak fisik juga didukung.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== HOW IT WORKS ============== -->
+        <section id="cara-kerja" class="relative py-20 sm:py-28 bg-white border-y border-surface-200" aria-labelledby="cara-kerja-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Cara Kerja</p>
+                    <h2 id="cara-kerja-title" class="section-title">Empat langkah, invoice langsung jadi.</h2>
+                    <p class="section-sub">
+                        Tanpa kurva belajar dan tanpa pelatihan khusus. Hampir semua orang &mdash; mulai dari freelancer pemula hingga pemilik UMKM yang baru terjun ke digital &mdash;
+                        bisa membuat invoice pertamanya kurang dari satu menit. Berikut alur singkatnya:
+                    </p>
+                </div>
+
+                <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="step-card reveal">
+                        <span class="step-num">01</span>
+                        <h3>Tap tombol tambah</h3>
+                        <p>Buka aplikasi dan tap ikon <span class="text-slate-900 font-semibold">+</span> di pojok layar untuk memulai pembuatan invoice baru. Aplikasi langsung membawa Anda ke form input.</p>
+                    </div>
+                    <div class="step-card reveal">
+                        <span class="step-num">02</span>
+                        <h3>Isi data invoice</h3>
+                        <p>Pilih profil bisnis, pilih klien dari daftar, tambahkan item produk &amp; harga, lalu atur pajak atau diskon jika diperlukan. Semua field jelas dan beruntun.</p>
+                    </div>
+                    <div class="step-card reveal">
+                        <span class="step-num">03</span>
+                        <h3>Pilih template</h3>
+                        <p>Pilih salah satu template invoice profesional yang paling sesuai dengan brand bisnis Anda. Preview tersedia langsung sebelum invoice difinalisasi.</p>
+                    </div>
+                    <div class="step-card reveal">
+                        <span class="step-num">04</span>
+                        <h3>Submit &amp; bagikan</h3>
+                        <p>Tap submit, invoice digenerate otomatis dalam bentuk PDF rapi. Bagikan langsung ke klien lewat WhatsApp, email, atau metode lainnya dalam sekali tap.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== GALLERY ============== -->
+        <section id="galeri" class="relative py-20 sm:py-28" aria-labelledby="galeri-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Galeri Aplikasi</p>
+                    <h2 id="galeri-title" class="section-title">Lihat Your Invoice lebih dekat.</h2>
+                    <p class="section-sub">
+                        Antarmuka modern, ringan, dan fokus pada hal yang Anda butuhkan untuk menyelesaikan invoice dengan cepat.
+                        Berikut beberapa cuplikan layar dari aplikasi yang menggambarkan pengalaman menggunakan Your Invoice sehari-hari.
+                    </p>
+                </div>
+
+                <div class="mt-14 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-5">
+                    <figure class="gallery-card reveal col-span-2 md:col-span-2 lg:col-span-2 lg:row-span-2">
+                        <img src="assets/screenshoots/home.jpg" alt="Tampilan beranda aplikasi Your Invoice" loading="lazy" />
+                        <figcaption>Beranda Aplikasi</figcaption>
+                    </figure>
+                    <figure class="gallery-card reveal">
+                        <img src="assets/screenshoots/add-invoice.jpg" alt="Halaman tambah invoice baru" loading="lazy" />
+                        <figcaption>Tambah Invoice</figcaption>
+                    </figure>
+                    <figure class="gallery-card reveal">
+                        <img src="assets/screenshoots/clients.jpg" alt="Daftar klien yang tersimpan di aplikasi" loading="lazy" />
+                        <figcaption>Daftar Klien</figcaption>
+                    </figure>
+                    <figure class="gallery-card reveal">
+                        <img src="assets/screenshoots/currencies.jpg" alt="Pengaturan multi mata uang IDR dan USD" loading="lazy" />
+                        <figcaption>Mata Uang</figcaption>
+                    </figure>
+                    <figure class="gallery-card reveal">
+                        <img src="assets/screenshoots/invoice-histories.jpg" alt="Riwayat seluruh invoice yang pernah dibuat" loading="lazy" />
+                        <figcaption>Riwayat Invoice</figcaption>
+                    </figure>
+                    <figure class="gallery-card reveal">
+                        <img src="assets/screenshoots/invoice-result-1.jpg" alt="Hasil invoice menggunakan template pertama" loading="lazy" />
+                        <figcaption>Template 1</figcaption>
+                    </figure>
+                    <figure class="gallery-card reveal">
+                        <img src="assets/screenshoots/invoice-result-2.jpg" alt="Hasil invoice menggunakan template kedua" loading="lazy" />
+                        <figcaption>Template 2</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== BENEFITS / WHY ============== -->
+        <section id="manfaat" class="relative py-20 sm:py-28 bg-white border-y border-surface-200" aria-labelledby="manfaat-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Manfaat</p>
+                    <h2 id="manfaat-title" class="section-title">Mengapa memilih Your Invoice?</h2>
+                    <p class="section-sub">
+                        Bukan sekadar pembuat invoice. Your Invoice membawa cara berpikir baru dalam mengelola tagihan: cepat, ringan, hemat data,
+                        dan menghormati privasi pengguna. Berikut manfaat konkret yang akan Anda rasakan sejak hari pertama.
+                    </p>
+                </div>
+
+                <div class="mt-14 grid md:grid-cols-2 gap-5">
+                    <div class="benefit-card reveal">
+                        <h3><span class="bullet">01</span> Hemat waktu hingga 10x lipat</h3>
+                        <p>Lupakan jam-jam yang habis untuk merapikan kolom spreadsheet atau format dokumen. Dengan Your Invoice, satu invoice profesional dapat selesai dalam waktu kurang dari satu menit, sehingga Anda punya lebih banyak waktu untuk pekerjaan yang benar-benar bernilai bagi bisnis.</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <h3><span class="bullet">02</span> Terlihat profesional di mata klien</h3>
+                        <p>Template invoice yang rapi dan konsisten membantu Anda tampil meyakinkan, bahkan jika bisnis Anda baru berjalan. Klien mendapatkan dokumen yang jelas, mudah dibaca, dan menyertakan semua informasi pembayaran yang mereka butuhkan untuk segera melunasi tagihan.</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <h3><span class="bullet">03</span> Kontrol penuh atas data Anda</h3>
+                        <p>Tidak ada akun yang harus dibuat, tidak ada data yang dikirim ke cloud. Riwayat invoice, daftar klien, dan profil bisnis Anda tersimpan eksklusif di perangkat. Cocok untuk pelaku usaha yang memprioritaskan privasi dan keamanan informasi pelanggan.</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <h3><span class="bullet">04</span> Bekerja di mana pun, kapan pun</h3>
+                        <p>Sedang di lapangan? Di kafe tanpa Wi-Fi? Di tengah perjalanan? Tidak masalah. Your Invoice dirancang untuk bekerja sepenuhnya secara offline. Selama ada smartphone Android di tangan, Anda bisa membuat dan mengirim invoice ke klien.</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <h3><span class="bullet">05</span> Cocok untuk berbagai skala bisnis</h3>
+                        <p>Mulai dari freelancer desainer, fotografer, jasa servis, toko online, hingga UMKM dengan beberapa lini bisnis &mdash; semua dapat dilayani oleh Your Invoice. Fitur multi-bisnis dan multi-klien memastikan aplikasi tetap nyaman digunakan saat bisnis Anda bertumbuh.</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <h3><span class="bullet">06</span> Gratis tanpa batasan tersembunyi</h3>
+                        <p>Tidak ada langganan bulanan, tidak ada biaya per invoice, dan tidak ada watermark. Semua fitur utama tersedia gratis di Google Play Store. Anda bisa mulai menggunakan Your Invoice sekarang juga tanpa perlu mengeluarkan biaya sepeser pun.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== USE CASES ============== -->
+        <section class="relative py-20 sm:py-28" aria-labelledby="use-cases-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Untuk Siapa?</p>
+                    <h2 id="use-cases-title" class="section-title">Dipakai oleh berbagai jenis bisnis &amp; profesional.</h2>
+                    <p class="section-sub">
+                        Your Invoice cukup fleksibel untuk dipakai oleh siapa saja yang perlu membuat tagihan secara teratur.
+                        Berikut beberapa contoh skenario penggunaan yang paling umum kami temui di kalangan pengguna.
+                    </p>
+                </div>
+
+                <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/><path d="m2 7 10 5 10-5-10-5z"/></svg></div>
+                        <h3>Freelancer Kreatif</h3>
+                        <p>Desainer, penulis, fotografer, web developer, dan ilustrator yang mengirim invoice secara berkala untuk setiap proyek atau retainer dari klien lokal maupun internasional.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+                        <h3>UMKM &amp; Toko Online</h3>
+                        <p>Pemilik usaha kecil yang berjualan di marketplace, social commerce, atau toko fisik dan butuh dokumen tagihan resmi untuk pelanggan B2B atau order grosir.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 14L12 22 3 14"/><path d="M21 10L12 18 3 10"/><path d="M21 6L12 14 3 6"/></svg></div>
+                        <h3>Penyedia Jasa</h3>
+                        <p>Konsultan, pelatih, jasa servis kendaraan, jasa kebersihan, dan penyedia layanan profesional lainnya yang menagih klien per jam, per kunjungan, atau per paket.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M16 8a4 4 0 0 1-8 0"/></svg></div>
+                        <h3>Kafe, Resto &amp; Katering</h3>
+                        <p>Bisnis kuliner yang menerima pesanan acara, katering kantor, atau partai besar dan membutuhkan invoice rapi untuk konfirmasi pesanan dan pelunasan.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 21V9"/></svg></div>
+                        <h3>Event Organizer</h3>
+                        <p>Penyelenggara acara, vendor wedding, dan tim produksi yang harus mengirim banyak invoice ke vendor maupun klien dalam jangka waktu rapat dan beruntun.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></div>
+                        <h3>Bisnis Multi Cabang</h3>
+                        <p>Pemilik usaha yang mengelola lebih dari satu lini bisnis di bawah satu atap. Fitur multi-bisnis membantu memisahkan branding dan data masing-masing usaha tanpa repot.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== ABOUT ============== -->
+        <section id="tentang" class="relative py-20 sm:py-28 bg-white border-y border-surface-200" aria-labelledby="tentang-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="reveal">
+                        <p class="eyebrow">Tentang Kami</p>
+                        <h2 id="tentang-title" class="section-title">Dibangun oleh tim yang peduli pada detail.</h2>
+                        <p class="section-sub">
+                            Your Invoice adalah salah satu produk dari <span class="text-slate-900 font-semibold">nexadream.id</span> &mdash;
+                            perusahaan software dan IT consultant yang membantu bisnis menghadirkan produk digital berkualitas. Kami percaya
+                            bahwa tools yang baik harus cepat, ringan, mudah dipelajari, dan menghormati privasi penggunanya.
+                        </p>
+                        <p class="mt-4 text-slate-600 leading-relaxed">
+                            Sejak awal, nexadream.id berkomitmen untuk membangun aplikasi yang benar-benar memecahkan masalah nyata pelaku usaha di
+                            Indonesia. Your Invoice lahir dari pengalaman kami melihat banyak freelancer dan UMKM yang masih kesulitan membuat
+                            invoice dengan rapi. Kami ingin menjawabnya dengan aplikasi sederhana, namun tetap profesional dan modern.
+                        </p>
+
+                        <div class="mt-8 grid sm:grid-cols-3 gap-4">
+                            <div class="stat-card">
+                                <div class="stat-num">5★</div>
+                                <div class="stat-lbl">Kualitas Pengembangan</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-num">100%</div>
+                                <div class="stat-lbl">Data di Perangkat Anda</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-num">24/7</div>
+                                <div class="stat-lbl">Tersedia Offline</div>
+                            </div>
+                        </div>
+
+                        <a href="mailto:halo@nexadream.id" class="btn-ghost mt-8">Hubungi Tim Nexadream</a>
+                    </div>
+
+                    <div class="reveal">
+                        <div class="about-frame">
+                            <div class="about-frame__inner">
+                                <div class="flex items-center gap-3">
+                                    <span class="h-10 w-10 rounded-xl bg-white border border-surface-200 flex items-center justify-center">
+                                        <img src="assets/brand/logo.png" alt="Logo nexadream.id" class="h-7 w-7 object-contain" />
+                                    </span>
+                                    <div>
+                                        <p class="text-slate-900 font-semibold">nexadream.id</p>
+                                        <p class="text-xs text-slate-500">Software &amp; IT Consultant</p>
+                                    </div>
+                                </div>
+                                <p class="mt-5 text-slate-600 text-sm leading-relaxed">
+                                    Kami merancang solusi digital yang fokus pada kecepatan, keandalan, dan pengalaman pengguna &mdash;
+                                    mulai dari aplikasi mobile, web, hingga integrasi sistem internal perusahaan. Setiap produk yang
+                                    kami rilis mengusung prinsip yang sama: ringan, intuitif, dan menempatkan pengguna sebagai prioritas utama.
+                                </p>
+                                <ul class="mt-5 space-y-2.5 text-sm">
+                                    <li class="flex items-center gap-2 text-slate-700"><span class="dot"></span>Pengembangan aplikasi mobile &amp; web</li>
+                                    <li class="flex items-center gap-2 text-slate-700"><span class="dot"></span>UI/UX design &amp; produk digital</li>
+                                    <li class="flex items-center gap-2 text-slate-700"><span class="dot"></span>Konsultasi &amp; integrasi IT</li>
+                                    <li class="flex items-center gap-2 text-slate-700"><span class="dot"></span>Maintenance &amp; pengembangan jangka panjang</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== TESTIMONIALS ============== -->
+        <section class="relative py-20 sm:py-28" aria-labelledby="testimoni-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Apa Kata Pengguna</p>
+                    <h2 id="testimoni-title" class="section-title">Disukai oleh freelancer &amp; pelaku UMKM.</h2>
+                    <p class="section-sub">
+                        Berikut beberapa pengalaman yang dibagikan pengguna Your Invoice setelah menggunakan aplikasi ini untuk
+                        mengelola invoice harian mereka. Cerita mereka menjadi salah satu motivasi terbesar kami untuk terus berkembang.
+                    </p>
+                </div>
+
+                <div class="mt-14 grid md:grid-cols-3 gap-5">
+                    <figure class="testi-card reveal">
+                        <blockquote>
+                            <p>“Aplikasi paling ringan yang pernah saya coba untuk buat invoice. Beneran cepat, dan saya suka karena datanya tidak ke mana-mana. Cocok banget buat freelancer.”</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="testi-name">Rina A.</span>
+                            <span class="testi-role">UI/UX Designer Freelance</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="testi-card reveal">
+                        <blockquote>
+                            <p>“Sangat membantu untuk usaha katering saya. Invoice tampil profesional, dan saya bisa pakai bahkan saat di lokasi acara tanpa sinyal. Recommended.”</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="testi-name">Bagas P.</span>
+                            <span class="testi-role">Owner Bagas Catering</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="testi-card reveal">
+                        <blockquote>
+                            <p>“Saya kelola dua brand sekaligus dengan satu HP. Fitur multi-bisnis di Your Invoice menyelamatkan saya dari spreadsheet yang berantakan.”</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="testi-name">Sari M.</span>
+                            <span class="testi-role">Pemilik Bisnis Online</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== TIPS ============== -->
+        <section class="relative py-20 sm:py-28" aria-labelledby="tips-title">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Tips Praktis</p>
+                    <h2 id="tips-title" class="section-title">Tips membuat invoice yang efektif &amp; cepat dibayar.</h2>
+                    <p class="section-sub">
+                        Membuat invoice yang baik bukan hanya soal mengirim tagihan. Invoice adalah komunikasi resmi antara Anda dan klien.
+                        Berikut beberapa tips sederhana yang dapat membuat invoice Anda lebih profesional, mudah dipahami, dan lebih cepat dibayar.
+                    </p>
+                </div>
+
+                <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg></div>
+                        <h3>Kirim invoice tepat waktu</h3>
+                        <p>Semakin cepat invoice dikirim setelah pekerjaan atau pengiriman barang selesai, semakin tinggi peluangnya dibayar tepat waktu. Pastikan setiap transaksi langsung ditagihkan agar tidak menumpuk di akhir bulan.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8M16 17H8M10 9H8"/></svg></div>
+                        <h3>Cantumkan informasi lengkap</h3>
+                        <p>Pastikan invoice memuat nomor invoice unik, tanggal terbit, jatuh tempo, identitas bisnis, identitas klien, rincian item, total tagihan, serta metode pembayaran. Informasi yang lengkap meminimalkan keraguan klien.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                        <h3>Tetapkan jatuh tempo yang jelas</h3>
+                        <p>Hindari frasa ambigu seperti "segera" atau "secepatnya". Tetapkan tanggal jatuh tempo yang spesifik (misalnya 7 atau 14 hari setelah invoice diterbitkan) agar klien memiliki acuan jelas untuk pembayaran.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h12"/></svg></div>
+                        <h3>Rincikan setiap item dengan jelas</h3>
+                        <p>Daripada menulis satu baris "jasa desain", lebih baik rincikan menjadi beberapa baris kerja seperti "logo utama", "varian sekunder", dan "panduan brand". Klien lebih menghargai transparansi dan lebih nyaman membayar.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20"/></svg></div>
+                        <h3>Sediakan beberapa metode bayar</h3>
+                        <p>Beragam pilihan pembayaran &mdash; transfer bank, e-wallet, hingga QRIS &mdash; meningkatkan kemungkinan klien membayar dengan cepat. Your Invoice memungkinkan Anda menampilkan beberapa metode sekaligus dalam satu invoice.</p>
+                    </article>
+                    <article class="use-card reveal">
+                        <div class="use-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+                        <h3>Follow up dengan sopan</h3>
+                        <p>Jika invoice melewati jatuh tempo, kirim pengingat sopan melalui WhatsApp atau email. Sertakan ulang file PDF invoice agar klien tidak perlu mencari pesan lama. Komunikasi yang baik menjaga hubungan jangka panjang.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== FAQ ============== -->
+        <section id="faq" class="relative py-20 sm:py-28 bg-white border-y border-surface-200" aria-labelledby="faq-title">
+            <div class="max-w-4xl mx-auto px-5 sm:px-8">
+                <div class="text-center reveal">
+                    <p class="eyebrow justify-center">Pertanyaan Umum</p>
+                    <h2 id="faq-title" class="section-title">Sebelum Anda mengunduh.</h2>
+                    <p class="section-sub mx-auto">
+                        Beberapa hal yang sering ditanyakan calon pengguna Your Invoice. Jika pertanyaan Anda belum terjawab di sini,
+                        jangan ragu untuk menghubungi kami melalui email atau WhatsApp yang tertera di bagian footer halaman.
+                    </p>
+                </div>
+
+                <div class="mt-12 space-y-3">
+                    <details class="faq-item reveal" open>
+                        <summary>Apakah aplikasi Your Invoice benar-benar gratis?</summary>
+                        <p>Ya. Anda dapat mengunduh dan menggunakan seluruh fitur utama Your Invoice tanpa biaya langganan apa pun.
+                        Tidak ada biaya tersembunyi, tidak ada batasan jumlah invoice, dan tidak ada watermark pada hasil PDF.</p>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>Apakah data invoice saya aman?</summary>
+                        <p>Sangat aman. Semua data &mdash; termasuk daftar klien, profil bisnis, dan riwayat invoice &mdash; disimpan di local storage perangkat Anda
+                        dan tidak dikirim ke server mana pun. Selama Anda menjaga perangkat dan akses ke perangkat tersebut, data Anda akan tetap aman.</p>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>Apakah aplikasi bisa digunakan tanpa internet?</summary>
+                        <p>Bisa. Your Invoice dirancang untuk berjalan sepenuhnya secara offline. Anda dapat membuat invoice di mana saja, kapan saja, bahkan saat tidak ada sinyal sama sekali.</p>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>Apakah saya bisa mengelola lebih dari satu bisnis?</summary>
+                        <p>Tentu. Anda dapat menyimpan beberapa profil bisnis dan beralih di antara keduanya dengan cepat saat membuat invoice baru.
+                        Tiap profil bisa memiliki nama, alamat, logo, dan informasi kontak yang berbeda.</p>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>Mata uang apa saja yang didukung Your Invoice?</summary>
+                        <p>Saat ini Your Invoice mendukung Rupiah (IDR) dan US Dollar (USD), dengan nilai konversi yang dapat Anda atur secara manual sesuai kurs yang berlaku.
+                        Hal ini memberi Anda fleksibilitas untuk menerbitkan invoice ke klien internasional tanpa repot membuka aplikasi konversi terpisah.</p>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>Bagaimana cara menambahkan metode pembayaran ke invoice?</summary>
+                        <p>Buka menu pengaturan, pilih Metode Pembayaran, lalu tambahkan rekening bank, e-wallet, atau metode lain yang ingin ditampilkan otomatis di setiap invoice yang Anda buat.</p>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>Apakah Your Invoice cocok untuk freelancer dan UMKM?</summary>
+                        <p>Sangat cocok. Your Invoice dirancang khusus untuk freelancer, pelaku UMKM, dan bisnis kecil yang membutuhkan tools penagihan cepat tanpa kerumitan software akuntansi yang besar.</p>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary>Apakah saya bisa mengekspor invoice ke PDF?</summary>
+                        <p>Bisa. Setiap invoice yang Anda buat dapat langsung diekspor menjadi file PDF profesional yang siap dibagikan via WhatsApp, email, atau aplikasi pesan lainnya.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============== CTA ============== -->
+        <section class="relative py-20 sm:py-28">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="cta-banner reveal">
+                    <div class="cta-banner__glow" aria-hidden="true"></div>
+                    <div class="relative z-10 grid md:grid-cols-[1fr_auto] gap-8 items-center">
+                        <div>
+                            <p class="eyebrow eyebrow--on-brand">Mulai Sekarang</p>
+                            <h2 class="font-display font-extrabold text-white text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight">
+                                Siap kirim invoice pertama Anda hari ini?
+                            </h2>
+                            <p class="mt-4 text-white/90 max-w-xl leading-relaxed">
+                                Unduh Your Invoice gratis dari Google Play Store dan rasakan cara baru membuat invoice &mdash; cepat, rapi, dan privat.
+                                Tidak butuh registrasi, tidak butuh pelatihan. Cukup install dan langsung pakai.
+                            </p>
+                        </div>
+                        <div class="flex md:justify-end">
+                            <a href="https://play.google.com/store/apps/details?id=com.caraguna.your_invoice&hl=id" target="_blank" rel="noopener" class="btn-on-brand text-base">
+                                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814 13.79 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zM14.93 13.14l2.71 2.71-11.022 6.28zm0-2.28L6.618 1.87 17.64 8.15zM20.36 8.96l2.61 1.49a1 1 0 0 1 0 1.74l-2.7 1.54-3.13-3.135z"/></svg>
+                                Unduh di Play Store
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============== FOOTER ============== -->
+    <footer class="relative border-t border-surface-200 bg-white">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div class="md:col-span-2">
+                    <a href="#hero" class="flex items-center gap-2.5">
+                        <span class="relative inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white border border-surface-200">
+                            <img src="assets/brand/logo.png" alt="Logo Your Invoice" class="h-7 w-7 object-contain" />
+                        </span>
+                        <span class="font-display font-bold text-slate-900 text-lg">Your Invoice</span>
+                    </a>
+                    <p class="mt-4 text-sm text-slate-600 max-w-md leading-relaxed">
+                        Aplikasi pembuat invoice profesional yang ringan, offline, dan menjaga privasi data Anda.
+                        Salah satu produk dari nexadream.id, dikembangkan di Indonesia untuk pelaku usaha Indonesia dan global.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-display font-semibold text-slate-900 mb-3">Kontak</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2">
+                            <svg class="h-4 w-4 mt-0.5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+                            <a href="mailto:halo@nexadream.id" class="hover:text-brand-600 transition">halo@nexadream.id</a>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="h-4 w-4 mt-0.5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="https://wa.me/6285159664106" target="_blank" rel="noopener" class="hover:text-brand-600 transition">+62 851-5966-4106</a>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <svg class="h-4 w-4 mt-0.5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Jember, Indonesia</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-display font-semibold text-slate-900 mb-3">Navigasi</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li><a href="#fitur" class="hover:text-brand-600 transition">Fitur</a></li>
+                        <li><a href="#cara-kerja" class="hover:text-brand-600 transition">Cara Kerja</a></li>
+                        <li><a href="#galeri" class="hover:text-brand-600 transition">Galeri</a></li>
+                        <li><a href="#manfaat" class="hover:text-brand-600 transition">Manfaat</a></li>
+                        <li><a href="#tentang" class="hover:text-brand-600 transition">Tentang</a></li>
+                        <li><a href="#faq" class="hover:text-brand-600 transition">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-surface-200 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-slate-500">
+                <p>&copy; <span id="year"></span> Your Invoice. All rights reserved.</p>
+                <p>Powered by <a href="https://nexadream.id" target="_blank" rel="noopener" class="text-gradient font-semibold">nexadream.id</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
